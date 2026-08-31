@@ -1,0 +1,35 @@
+*{
+    background-color: black;
+    color: white;
+}
+
+header nav{
+    
+}
+
+header img{
+    width: 200px;
+}
+#firstsection h2{
+    color: rgb(161, 11, 241);
+}
+#smalldetails{
+    color: gray;
+}
+#buybox{
+    background-color: rgb(161, 11, 241) ;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+#learnbox{
+    width: 100px;
+    height: 30px;
+     border-radius: 10px;
+    text-align: center;
+}
+#boxsection{
+    height: 100px;
+    border-radius: 10px;
+}
